@@ -1,0 +1,255 @@
+html_dan_css = """
+<style>
+html {
+    scroll-behavior: smooth; /* Membuat efek scroll halus saat menu diklik */
+    scroll-padding-top: 80px; /* Mencegah judul section tertutup header yang sticky */
+}
+body {
+    background-color: rgb(27, 118, 154);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.main-header {
+    width: 100%;
+    background-color: rgb(7, 52, 118);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.header-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+.brand h1 {
+    color: rgb(253, 253, 255);
+    margin: 0;
+    font-size: 28px;
+}
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+.main-nav li {
+    margin: 0;
+}
+.main-nav a {
+    position: relative;
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: rgb(250, 250, 251);
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.main-nav a:hover {
+    background-color: lightslategray;
+    color: white;
+    transform: translateY(-5px);  
+}
+.main-nav a.active {
+    background-color: rgb(34, 37, 34);
+    color: white;
+    box-shadow: 0 5px;
+}
+.form-label {
+    font-weight: bold;
+}
+.form-section {
+    width: 60%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.form-section h3 {
+    margin-top: 0;
+    color: rgb(126, 28, 61);
+}
+.card-box {
+    max-width: 650px;
+    margin: 30px auto; /* Diubah agar posisi kotak berada di tengah */
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+.card-box h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: rgb(7, 52, 118);
+}
+.card-box table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+.card-box th, .card-box td {
+    padding: 8px;
+    text-align: left;
+}
+</style>
+
+<header class="main-header">
+    <div class="header-container">
+        <div class="brand"><h1>XI TKJ 2</h1></div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#AboutMe">About Me</a></li>
+                <li><a href="#Skill">Skill</a></li>
+                <li><a href="#Experience">Experience</a></li>
+                <li><a href="#Galery">Galery</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<center>
+    <h1 style="color: rgb(26, 23, 26);">Selamat Datang di My Portfolio</h1>
+    <p style="color: white;">Hallo, ini halaman portofolio saya. Ada beberapa hal yang ingin saya sampaikan ke Anda semuanya</p>
+</center>
+
+<!-- BAGIAN ABOUT ME -->
+<section id="AboutMe" class="about-section">
+    <div class="card-box">
+        <h3>A. Identitas (About Me)</h3>
+        <table border="1" cellpadding="5" cellspacing="0">
+             <tr>
+                <th>Foto</th>
+                <td><img src="seviya.png" width="100" height="100" alt="Foto Seviya"></td>
+            </tr>
+            <tr>
+                <th>Nama</th>
+                <td>Seviya Nur Aini</td>
+            </tr>
+            <tr>
+                <th>Alamat</th>
+                <td>Soso, Blitar</td>
+            </tr>
+            <tr>
+                <th>No. HP</th>
+                <td><a href="https://wa.me/6285792748604" target="_blank">Chat Me</a></td>
+            </tr>
+            <tr>
+                <th>Pelajar</th>
+                <td>Teknik Komputer dan Jaringan</td>
+            </tr>
+            <tr>
+                <th>Trainer</th>
+                <td>
+                    <ul>
+                        <li>Google Master Trainer</li>
+                        <li>Trainer Mikrotik</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- BAGIAN SKILL -->
+<section id="Skill">
+    <div class="card-box">
+        <h3>B. Skill</h3>
+        <ul>
+            <li>Konfigurasi Jaringan Mikrotik</li>
+            <li>Instalasi Sistem Operasi & Server</li>
+            <li>HTML & CSS Dasar</li>
+        </ul>
+    </div>
+</section>
+
+<!-- BAGIAN EXPERIENCE -->
+<section id="Experience">
+    <div class="card-box">
+        <h3>C. Experience</h3>
+        <p>Pengalaman praktik kerja lapangan dan pelatihan jaringan komputer.</p>
+    </div>
+</section>
+
+<!-- BAGIAN GALERY -->
+<section id="Galery">
+    <div class="card-box">
+        <h3>D. Galery</h3>
+        <p>Dokumentasi kegiatan praktik TKJ.</p>
+    </div>
+</section>
+
+<!-- BAGIAN FORM -->
+<section id="kenal" class="form-section">
+    <h3>E. Saling Berkenalan</h3>
+    <form>
+        <table>
+            <tr>
+                <td class="form-label"><label for="name">Nama</label></td>
+                <td>:</td>
+                <td><input type="text" id="name" name="name"></td>
+            </tr>
+            <tr>
+                <td class="form-label"><label for="email">Email</label></td>
+                <td>:</td>
+                <td><input type="email" id="email" name="email"></td>
+            </tr>
+            <tr>
+                <td class="form-label">Jenis Kelamin</td>
+                <td>:</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Laki-laki</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Perempuan</label>
+                </td>
+            </tr>
+            <tr>
+                <td class="form-label"><label for="tempat">Tempat Lahir</label></td>
+                <td>:</td>
+                <td>
+                    <select id="tempat" name="tempat">
+                        <option value="">Pilih</option>
+                        <option value="blitar">Blitar</option>
+                        <option value="malang">Malang</option>
+                        <option value="surabaya">Surabaya</option>
+                        <option value="jakarta">Jakarta</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td class="form-label">Ciri khas</td>
+                <td>:</td>
+                <td>
+                    <input type="checkbox" id="friendly" name="criteria" value="friendly">
+                    <label for="friendly">Ramah</label>
+                    <input type="checkbox" id="cakep" name="criteria" value="cakep">
+                    <label for="cakep">Cakep</label>
+                </td>
+            </tr>
+            <tr>
+                <td class="form-label"><label for="message">Pesan</label></td>
+                <td>:</td>
+                <td><textarea id="message" name="message" rows="4" cols="40"></textarea></td>
+            </tr>
+        </table>
+        <br>
+        <input type="submit" value="Continue">
+    </form>
+</section>       
+
+<footer style="text-align: center; color: white; padding-bottom: 20px;">
+    <hr style="width: 100%; border: 2px solid rgb(235, 235, 239);">
+    <p>&copy; 2026 Seviyanuraini. All rights reserved.</p>
+</footer>
+"""
+
+# Jika ingin menguji di browser secara penuh, simpan ke file .html:
+with open("portofolio.html", "w") as f:
+    f.write(html_dan_css)
+
+HTML(html_dan_css)
